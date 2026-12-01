@@ -1,7 +1,7 @@
 # Online-Examination-System
-# Reg No:
-# Name:
-# Date:
+# Reg No: 212225040278
+# Name: NAVEENKUMAR V
+# Date: 01-12-2026
 
 
 # AIM:
@@ -38,6 +38,7 @@ Specifying the context and requirements of a system
 → Modeling the basic flow of events in a sina use case.
 
 
+<img width="1140" height="816" alt="usecase" src="https://github.com/user-attachments/assets/3c77eea5-2c66-4e48-8615-7f39f7de7fb2" />
 
 
 
@@ -57,6 +58,7 @@ Visually express any specific needs of a system and disseminate that information
 
 Create detailed charts that…
 
+<img width="1233" height="883" alt="class" src="https://github.com/user-attachments/assets/3d4faaf2-34e6-426d-8892-04dce7149cdb" />
 
 
 # COMMUNICTION DIAGRAM:
@@ -66,6 +68,7 @@ A communication diagram offers the same information as a sequence diagram, but w
 Communication diagrams offer benefits similar to sequence diagrams, but they will offer a better understanding of how components communicate and interact with each other rather than solely emphasizing the sequence of events. They can be a useful reference for businesses, organizations, and engineers who need to visualize and understand the physical communications within a program. Try drawing a sequence diagram to:
 
 
+<img width="1216" height="875" alt="comm" src="https://github.com/user-attachments/assets/1e969edd-cc7a-4f9e-9243-120cf69e808f" />
 
 
 # PACKAGE DIAGRAM:
@@ -78,6 +81,7 @@ A well-designed package diagram provides numerous benefits to those looking to c
 
 
 
+<img width="1190" height="836" alt="pack" src="https://github.com/user-attachments/assets/9ac2c5c4-ac70-4e62-b38b-e65effdbe9e1" />
 
 
 
@@ -96,6 +100,7 @@ Demonstrate the logic of an algorithm.
 Describe the steps performed in a UML use case.
 
 
+<img width="565" height="743" alt="activity" src="https://github.com/user-attachments/assets/11c02ea7-b739-4e67-a6eb-27fa0694e958" />
 
 
 
@@ -117,6 +122,7 @@ Model the logic of a sophisticated procedure, function, or operation. See how ob
 Plan and understand the detailed functionality of an existing or future scenario.
 
 
+<img width="1213" height="876" alt="seq" src="https://github.com/user-attachments/assets/c26e027f-38d9-4b0f-bf2a-2e348d26a5ba" />
 
 
 
